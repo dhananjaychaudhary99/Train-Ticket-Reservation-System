@@ -1,51 +1,53 @@
-Train Ticket Reservation System
+# Train Ticket Reservation System
 
 A Java-based console application designed to simplify train ticket reservations. The project aims to provide essential railway reservation operations, including train search, passenger management, seat availability, ticket booking, PNR generation, and ticket cancellation.
 
-«Project Status: Under Development»
+> **Project Status:** Under Development
 
-Overview
+## Overview
 
 The Train Ticket Reservation System is a Core Java and Maven-based project developed to demonstrate object-oriented programming, application design, data management, input validation, and exception handling.
 
 The initial implementation is planned to use in-memory data storage without requiring an external database or web interface.
 
-Live Demo
+## Live Demo
 
 Visit the project website:
 
-"Train Ticket Reservation System – Live Website" (https://dhananjaychaudhary99.github.io/Train-Ticket-Reservation-System/)
+**[Train Ticket Reservation System – Live Website](https://dhananjaychaudhary99.github.io/Train-Ticket-Reservation-System/)**
 
-«Note: This GitHub Pages link provides the project's website. The Java console application itself is intended to run locally and cannot be executed directly through GitHub Pages.»
+> **Note:** This GitHub Pages link provides the project's website. The Java console application itself is intended to run locally and cannot be executed directly through GitHub Pages.
 
-Planned Features
+## Planned Features
 
-- Train Management: Add, view, and manage train information.
-- Train Search: Search for trains using relevant journey details.
-- Passenger Management: Maintain passenger information.
-- Seat Availability: Check available seats before booking.
-- Ticket Booking: Book tickets for passengers.
-- PNR Generation: Generate a unique Passenger Name Record (PNR) for each booking.
-- PNR Verification: Retrieve booking information using a PNR number.
-- Ticket Cancellation: Cancel existing reservations and update seat availability.
-- Input Validation: Validate user inputs and booking details.
-- Exception Handling: Handle invalid inputs and application errors appropriately.
+- **Train Management:** Add, view, and manage train information.
+- **Train Search:** Search for trains using relevant journey details.
+- **Passenger Management:** Maintain passenger information.
+- **Seat Availability:** Check available seats before booking.
+- **Ticket Booking:** Book tickets for passengers.
+- **PNR Generation:** Generate a unique Passenger Name Record (PNR) for each booking.
+- **PNR Verification:** Retrieve booking information using a PNR number.
+- **Ticket Cancellation:** Cancel existing reservations and update seat availability.
+- **Input Validation:** Validate user inputs and booking details.
+- **Exception Handling:** Handle invalid inputs and application errors appropriately.
 
-These are planned features; their implementation will be updated as development progresses.
+*These are planned features; their implementation will be updated as development progresses.*
 
-Technology Stack
+## Technology Stack
 
-Technology| Purpose
-Java 17+| Core application development
-Maven| Project management and build automation
-Git| Version control
-GitHub| Source code hosting and collaboration
-JUnit| Automated testing (planned)
+| Technology | Purpose |
+|---|---|
+| Java 17+ | Core application development |
+| Maven | Project management and build automation |
+| Git | Version control |
+| GitHub | Source code hosting and collaboration |
+| JUnit | Automated testing (planned) |
 
-Project Structure
+## Project Structure
 
 The project follows the standard Maven directory convention:
 
+```text
 Train-Ticket-Reservation-System/
 │
 ├── src/
@@ -64,10 +66,11 @@ Train-Ticket-Reservation-System/
 ├── LICENSE
 ├── README.md
 └── pom.xml
+```
 
 Additional Java classes and test files will be added as the application develops.
 
-Prerequisites
+## Prerequisites
 
 Install the following software:
 
@@ -77,36 +80,46 @@ Install the following software:
 
 Verify your installations:
 
+```bash
 java -version
 javac -version
 mvn -version
 git --version
+```
 
-Getting Started
+## Getting Started
 
-1. Clone the Repository
+### 1. Clone the Repository
 
+```bash
 git clone https://github.com/dhananjaychaudhary99/Train-Ticket-Reservation-System.git
+```
 
-2. Open the Project Directory
+### 2. Open the Project Directory
 
+```bash
 cd Train-Ticket-Reservation-System
+```
 
-3. Build and Test
+### 3. Build and Test
 
 After the application source code and tests have been added, run:
 
+```bash
 mvn clean test
+```
 
-4. Package the Application
+### 4. Package the Application
 
+```bash
 mvn clean package
+```
 
-5. Run the Application
+### 5. Run the Application
 
 The execution command will be documented after the main application entry point and build configuration are implemented.
 
-Learning Objectives
+## Learning Objectives
 
 This project aims to strengthen practical knowledge of:
 
@@ -121,7 +134,7 @@ This project aims to strengthen practical knowledge of:
 - Unit Testing
 - Git and GitHub
 
-Future Improvements
+## Future Improvements
 
 Potential enhancements include:
 
@@ -134,7 +147,7 @@ Potential enhancements include:
 
 These enhancements are not part of the initial implementation scope.
 
-Testing
+## Testing
 
 Automated tests will be added to verify core application functionality, including:
 
@@ -147,7 +160,7 @@ Automated tests will be added to verify core application functionality, includin
 
 Test results will be documented after the corresponding tests have been implemented and executed.
 
-Contributing
+## Contributing
 
 Contributions, suggestions, and improvements are welcome.
 
@@ -157,15 +170,15 @@ Contributions, suggestions, and improvements are welcome.
 4. Test your changes.
 5. Submit a pull request with a clear description.
 
-License
+## License
 
-This project is licensed under the MIT License. See the "LICENSE" (LICENSE) file for details.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-Author
+## Author
 
-Dhananjay Chaudhary
+**Dhananjay Chaudhary**
 
-GitHub: "@dhananjaychaudhary99" (https://github.com/dhananjaychaudhary99)
+GitHub: [@dhananjaychaudhary99](https://github.com/dhananjaychaudhary99)
 
 ---
 
